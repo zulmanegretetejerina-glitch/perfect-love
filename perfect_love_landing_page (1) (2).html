@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sorprende con chocolates, peluches, flores y regalos especiales de Perfect Love – Chocolate Para Tí. Pedidos por WhatsApp en Santa Cruz de la Sierra y envíos a Bolivia.">
+  <meta name="theme-color" content="#4b1027">
+  <title>Perfect Love | Chocolate Para Tí</title>
+  <style>
+    :root{
+      --wine:#4b1027; --berry:#7d173d; --rose:#d94d7b; --pink:#f8e7ed;
+      --blush:#fff8fa; --gold:#c9a36a; --ink:#2d1720; --muted:#765f68;
+      --white:#fff; --line:rgba(75,16,39,.12); --shadow:0 22px 60px rgba(75,16,39,.12);
+      --radius:26px; --max:1160px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--blush);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+    a{color:inherit}
+    .sans{font-family:Arial,Helvetica,sans-serif}
+    .wrap{width:min(var(--max),calc(100% - 40px));margin-inline:auto}
+    .topbar{background:var(--wine);color:#fff;text-align:center;padding:9px 16px;font:600 12px/1.4 Arial,sans-serif;letter-spacing:.08em}
+    header{position:sticky;top:0;z-index:10;background:rgba(255,248,250,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+    .brand-mark{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#f4c8d6,#fff);color:var(--berry);font-size:23px;border:1px solid #e9c2d0}
+    .brand-name{font-size:25px;line-height:1;color:var(--wine);font-style:italic}
+    .brand-sub{display:block;margin-top:5px;font:600 9px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+    nav{display:flex;align-items:center;gap:27px;font:600 13px Arial,sans-serif}
+    nav a{text-decoration:none;color:#60404c}
+    nav a:hover{color:var(--rose)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;background:var(--wine);color:#fff;text-decoration:none;padding:13px 21px;font:700 13px Arial,sans-serif;box-shadow:0 9px 22px rgba(75,16,39,.16);transition:transform .2s,background .2s}
+    .nav-cta:hover,.btn:hover{background:var(--berry);transform:translateY(-2px)}
+    .btn.light{background:#fff;color:var(--wine);border:1px solid var(--line);box-shadow:none}
+    .hero{position:relative;overflow:hidden;padding:78px 0 86px;background:radial-gradient(circle at 82% 20%,#f7dce5 0,transparent 28%),linear-gradient(125deg,#fff8fa 0%,#f9e8ee 58%,#f2d6e1 100%)}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(201,163,106,.35);border-radius:50%;pointer-events:none}
+    .hero:before{width:440px;height:440px;right:-170px;top:-230px}
+    .hero:after{width:310px;height:310px;left:-190px;bottom:-210px}
+    .hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:55px}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--berry);font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+    h1{font-size:clamp(46px,6.2vw,78px);line-height:.99;letter-spacing:-.045em;color:var(--wine);font-weight:500;margin:20px 0}
+    h1 em{color:var(--rose);font-weight:400}
+    .hero-copy{font:17px/1.8 Arial,sans-serif;color:#654d57;max-width:560px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
+    .micro{margin-top:20px;color:#806b74;font:12px Arial,sans-serif}
+    .visual{min-height:420px;position:relative;display:grid;place-items:center}
+    .halo{position:absolute;width:min(390px,90%);aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#f4cbd8,#fff3f6);box-shadow:inset 0 0 0 1px rgba(255,255,255,.8),0 25px 70px rgba(110,35,64,.12)}
+    .gift-scene{position:relative;width:300px;height:310px;display:flex;align-items:center;justify-content:center}
+    .gift-box{position:absolute;width:205px;height:165px;bottom:35px;background:linear-gradient(135deg,#741735,#4b1027);border-radius:8px 8px 14px 14px;box-shadow:0 24px 35px rgba(75,16,39,.25);transform:rotate(-5deg)}
+    .gift-box:before{content:"";position:absolute;left:-10px;right:-10px;top:-19px;height:32px;border-radius:6px;background:linear-gradient(90deg,#d9b77d,#f3dfb4,#c39a5c)}
+    .gift-box:after{content:"";position:absolute;left:50%;top:-20px;bottom:0;width:24px;transform:translateX(-50%);background:linear-gradient(90deg,#d9b77d,#f5e2b7,#c39a5c)}
+    .ribbon{position:absolute;z-index:2;top:58px;left:50%;width:95px;height:62px;transform:translateX(-50%)}
+    .ribbon:before,.ribbon:after{content:"";position:absolute;width:47px;height:35px;border:8px solid #d9ad70;border-radius:80% 15% 80% 15%}
+    .ribbon:before{left:0;transform:rotate(28deg)}
+    .ribbon:after{right:0;transform:scaleX(-1) rotate(28deg)}
+    .ribbon i{position:absolute;left:39px;top:25px;width:19px;height:19px;border-radius:50%;background:#e8c58d;z-index:3}
+    .choc{position:absolute;z-index:3;width:48px;height:40px;border-radius:48% 48% 40% 40%;background:radial-gradient(circle at 32% 25%,#9d6047,#4a2019 66%);box-shadow:inset -4px -5px 0 rgba(0,0,0,.15),0 8px 12px rgba(48,15,18,.2)}
+    .choc.one{top:94px;left:48px;transform:rotate(-18deg)}
+    .choc.two{top:118px;right:43px;transform:rotate(17deg);background:radial-gradient(circle at 32% 25%,#c58a68,#713b2b 66%)}
+    .choc.three{top:45px;right:79px;width:39px;height:34px;background:radial-gradient(circle at 32% 25%,#d6a0a0,#762b42 66%)}
+    .floating-heart{position:absolute;color:#c74775;font-size:36px}
+    .floating-heart.a{top:37px;left:24px;transform:rotate(-15deg)}
+    .floating-heart.b{right:14px;bottom:58px;font-size:27px}
+    .seal{position:absolute;right:0;bottom:28px;background:#fff;border:1px solid #eed6df;border-radius:50%;width:104px;height:104px;display:grid;place-items:center;text-align:center;color:var(--wine);font:italic 15px Georgia,serif;box-shadow:var(--shadow);transform:rotate(9deg)}
+    section{padding:82px 0}
+    .section-head{text-align:center;max-width:690px;margin:0 auto 42px}
+    .kicker{font:700 11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
+    h2{font-size:clamp(34px,4vw,48px);line-height:1.1;color:var(--wine);font-weight:500;margin:12px 0}
+    .section-head p{font:15px/1.8 Arial,sans-serif;color:var(--muted);margin:0}
+    .products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .product{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 12px 34px rgba(75,16,39,.055);transition:transform .22s,box-shadow .22s}
+    .product:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .product-art{height:185px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(145deg,#f8e1e9,#fff8fa)}
+    .product-art:before{content:"";position:absolute;width:145px;height:145px;border:1px solid rgba(201,163,106,.45);border-radius:50%}
+    .product-art span{position:relative;font-size:66px;filter:drop-shadow(0 10px 8px rgba(75,16,39,.12))}
+    .product:nth-child(2) .product-art{background:linear-gradient(145deg,#f4e5d4,#fffaf4)}
+    .product:nth-child(3) .product-art{background:linear-gradient(145deg,#f6dce5,#fff6f8)}
+    .product:nth-child(4) .product-art{background:linear-gradient(145deg,#eee0e8,#fff8fb)}
+    .product-body{padding:22px}
+    .product h3{font-size:21px;color:var(--wine);font-weight:500;margin:0 0 8px}
+    .product p{font:13px/1.7 Arial,sans-serif;color:var(--muted);margin:0 0 16px}
+    .text-link{font:700 12px Arial,sans-serif;color:var(--berry);text-decoration:none}
+    .text-link:hover{text-decoration:underline}
+    .promise{background:var(--wine);color:#fff;position:relative;overflow:hidden}
+    .promise:after{content:"♡";position:absolute;right:5%;top:-85px;font-size:330px;color:rgba(255,255,255,.045);line-height:1}
+    .promise .section-head h2,.promise .section-head p{color:#fff}
+    .promise .kicker{color:#edb7c9}
+    .benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative;z-index:1}
+    .benefit{padding:27px;border:1px solid rgba(255,255,255,.18);border-radius:22px;background:rgba(255,255,255,.07)}
+    .benefit .ico{font-size:26px}
+    .benefit h3{font-size:20px;font-weight:500;margin:10px 0 7px}
+    .benefit p{font:13px/1.75 Arial,sans-serif;color:#f2dce4;margin:0}
+    .story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+    .story-card{min-height:330px;border-radius:30px;background:linear-gradient(145deg,#f5dce5,#fff8fa);display:grid;place-items:center;position:relative;overflow:hidden}
+    .story-card:before{content:"";position:absolute;width:260px;height:260px;border:1px solid #d9b77d;border-radius:50%}
+    .story-card strong{position:relative;color:var(--wine);font-size:46px;font-style:italic;font-weight:400;text-align:center;line-height:1.1}
+    .story-card small{display:block;font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;margin-top:15px;font-style:normal}
+    .story-copy p{font:15px/1.9 Arial,sans-serif;color:var(--muted)}
+    .story-copy .btn{margin-top:10px}
+    .contact{background:linear-gradient(135deg,#f8e6ed,#fff8fa)}
+    .contact-panel{background:#fff;border:1px solid var(--line);border-radius:30px;padding:42px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;box-shadow:var(--shadow)}
+    .contact-panel h2{margin-top:8px}
+    .contact-details{font:14px/1.9 Arial,sans-serif;color:var(--muted)}
+    .contact-details strong{color:var(--wine)}
+    footer{background:#2d0b19;color:#f8e9ef;padding:36px 0}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .footer-brand{font-size:25px;font-style:italic}
+    .footer-small{font:11px/1.7 Arial,sans-serif;color:#d7b9c5}
+    .float-wa{position:fixed;right:20px;bottom:20px;z-index:20;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#218c5a;color:#fff;text-decoration:none;font:700 25px Arial,sans-serif;box-shadow:0 10px 25px rgba(0,0,0,.2);border:3px solid #fff}
+    .float-wa:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid #e3ad62;outline-offset:4px}
+    @media(max-width:900px){nav{gap:14px}.hero-grid{gap:20px}.products{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:680px){
+      .wrap{width:min(100% - 30px,var(--max))}
+      .nav{height:68px}.brand-name{font-size:22px}nav{display:none}.nav-cta{padding:11px 15px;font-size:11px}
+      .hero{padding:55px 0 48px}.hero-grid{grid-template-columns:1fr;text-align:center}.eyebrow{justify-content:center}
+      .hero-copy{margin-inline:auto;font-size:15px}.hero-actions{justify-content:center}.visual{min-height:320px}.gift-scene{transform:scale(.84)}
+      section{padding:62px 0}.products{gap:12px}.product-art{height:140px}.product-art span{font-size:52px}.product-body{padding:16px}.product h3{font-size:18px}
+      .benefits{grid-template-columns:1fr}.story-grid{grid-template-columns:1fr;gap:28px}.story-card{min-height:250px}
+      .contact-panel{grid-template-columns:1fr;padding:27px}.contact-panel .btn{width:100%}.footer-inner{flex-direction:column;text-align:center}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topbar">DETALLES QUE ENDULZAN MOMENTOS ESPECIALES · SANTA CRUZ, BOLIVIA</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio" aria-label="Perfect Love, inicio">
+        <span class="brand-mark" aria-hidden="true">♡</span>
+        <span><span class="brand-name">Perfect Love</span><span class="brand-sub">Chocolate Para Tí</span></span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#productos">Productos</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/59168804601?text=Hola%2C%20quiero%20conocer%20sus%20productos%20de%20Perfect%20Love.">Consultar por WhatsApp ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Regalos con amor</div>
+          <h1>Un detalle especial puede <em>decirlo todo.</em></h1>
+          <p class="hero-copy">Sorprende a quienes más quieres con chocolates, peluches, flores y regalos para esos momentos que merecen recordarse.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://wa.me/59168804601?text=Hola%2C%20quiero%20hacer%20un%20pedido%20en%20Perfect%20Love.">Haz tu pedido por WhatsApp <span aria-hidden="true">♡</span></a>
+            <a class="btn light" href="#productos">Descubrir productos</a>
+          </div>
+          <p class="micro">Atención en tienda · Envíos a domicilio y a todos los departamentos de Bolivia</p>
+        </div>
+        <div class="visual" aria-label="Ilustración decorativa de un regalo con chocolates">
+          <div class="halo"></div>
+          <div class="gift-scene">
+            <span class="floating-heart a">♥</span><span class="floating-heart b">♡</span>
+            <span class="choc one"></span><span class="choc two"></span><span class="choc three"></span>
+            <div class="ribbon"><i></i></div><div class="gift-box"></div>
+          </div>
+          <div class="seal">Hecho para<br><strong>emocionar</strong> ♡</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="productos">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">Encuentra ese detalle</div>
+          <h2>Regalos para cada ocasión</h2>
+          <p>Elige una forma bonita de expresar cariño. Escríbenos y te ayudaremos a encontrar una opción especial.</p>
+        </div>
+        <div class="products">
+          <article class="product">
+            <div class="product-art" aria-hidden="true"><span>🍫</span></div>
+            <div class="product-body"><h3>Chocolates</h3><p>Bombones y detalles de chocolate para compartir dulces momentos.</p><a class="text-link" href="https://wa.me/59168804601?text=Hola%2C%20quisiera%20consultar%20por%20los%20chocolates.">Consultar chocolates ↗</a></div>
+          </article>
+          <article class="product">
+            <div class="product-art" aria-hidden="true"><span>🧸</span></div>
+            <div class="product-body"><h3>Peluches</h3><p>Un compañero suave y tierno para sorprender a alguien especial.</p><a class="text-link" href="https://wa.me/59168804601?text=Hola%2C%20quisiera%20ver%20los%20peluches%20disponibles.">Consultar peluches ↗</a></div>
+          </article>
+          <article class="product">
+            <div class="product-art" aria-hidden="true"><span>💐</span></div>
+            <div class="product-body"><h3>Flores y arreglos</h3><p>Detalles que acompañan cumpleaños, aniversarios y celebraciones.</p><a class="text-link" href="https://wa.me/59168804601?text=Hola%2C%20quisiera%20consultar%20por%20flores%20y%20arreglos.">Consultar arreglos ↗</a></div>
+          </article>
+          <article class="product">
+            <div class="product-art" aria-hidden="true"><span>🎁</span></div>
+            <div class="product-body"><h3>Cajas y regalos</h3><p>Cajas, canastas, bolsas de regalo y detalles para distintas ocasiones.</p><a class="text-link" href="https://wa.me/59168804601?text=Hola%2C%20quisiera%20consultar%20por%20cajas%20y%20regalos.">Consultar regalos ↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="promise">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">La experiencia Perfect Love</div>
+          <h2>Pequeños detalles, grandes sonrisas.</h2>
+          <p>Queremos ayudarte a elegir un regalo bonito y especial para cada momento.</p>
+        </div>
+        <div class="benefits">
+          <article class="benefit"><div class="ico" aria-hidden="true">♡</div><h3>Atención personalizada</h3><p>Te orientamos para encontrar un detalle acorde con la ocasión que quieres celebrar.</p></article>
+          <article class="benefit"><div class="ico" aria-hidden="true">✧</div><h3>Opciones para regalar</h3><p>Chocolates, peluches, flores, arreglos y complementos para sorprender.</p></article>
+          <article class="benefit"><div class="ico" aria-hidden="true">⌖</div><h3>Envíos disponibles</h3><p>Realizamos envíos a domicilio y a todos los departamentos de Bolivia. Consulta la coordinación de tu pedido.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros">
+      <div class="wrap story-grid">
+        <div class="story-card"><strong>Perfect Love<small>Chocolate Para Tí</small></strong></div>
+        <div class="story-copy">
+          <div class="kicker">Un regalo habla por ti</div>
+          <h2>Regalamos momentos especiales, endulzamos corazones.</h2>
+          <p>En Perfect Love encontrarás chocolates y detalles para acompañar cumpleaños, aniversarios, fechas especiales o simplemente para demostrar cuánto quieres a alguien.</p>
+          <p>Cuéntanos qué ocasión tienes en mente y te ayudaremos a consultar las opciones disponibles.</p>
+          <a class="btn" href="https://wa.me/59168804601?text=Hola%2C%20necesito%20ayuda%20para%20elegir%20un%20regalo.">Quiero elegir un regalo ♡</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <div class="wrap">
+        <div class="contact-panel">
+          <div>
+            <div class="kicker">Estamos para atenderte</div>
+            <h2>Tu próximo detalle especial comienza aquí.</h2>
+            <div class="contact-details">
+              <strong>Perfect Love – Chocolate Para Tí</strong><br>
+              Calle Ingavi N.º 324, Santa Cruz de la Sierra, Bolivia<br>
+              WhatsApp: <strong>68804601</strong><br>
+              Envíos a domicilio y a todos los departamentos de Bolivia.
+            </div>
+          </div>
+          <a class="btn" href="https://wa.me/59168804601?text=Hola%2C%20vengo%20de%20su%20pagina%20web%20y%20quiero%20hacer%20una%20consulta.">Escríbenos ahora ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div><div class="footer-brand">Perfect Love ♡</div><div class="footer-small">Chocolate Para Tí · Regalamos momentos especiales.</div></div>
+      <div class="footer-small">© <span id="year">2026</span> Perfect Love. Todos los derechos reservados.</div>
+    </div>
+  </footer>
+  <a class="float-wa" href="https://wa.me/59168804601?text=Hola%2C%20quiero%20informacion%20de%20Perfect%20Love." aria-label="Contactar a Perfect Love por WhatsApp">✆</a>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
